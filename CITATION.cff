@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "mechanistic_forgetting"
+authors:
+  - {family-names: Masip, given-names: Sergi}
+  - {family-names: van de Ven, given-names: Gido M.}
+  - {family-names: Ferrando, given-names: Javier}
+  - {family-names: Tuytelaars, given-names: Tinne}
+preferred-citation:
+  type: conference-paper
+  title: "Putting a Face to Forgetting: Continual Learning meets Mechanistic Interpretability"
+  authors:
+    - {family-names: Masip, given-names: Sergi}
+    - {family-names: van de Ven, given-names: Gido M.}
+    - {family-names: Ferrando, given-names: Javier}
+    - {family-names: Tuytelaars, given-names: Tinne}
+  collection-title: "Proceedings of the Fifth Conference on Lifelong Learning Agents (CoLLAs)"
+  year: 2026
+  identifiers: [{type: other, value: "arXiv:2601.22012"}]
